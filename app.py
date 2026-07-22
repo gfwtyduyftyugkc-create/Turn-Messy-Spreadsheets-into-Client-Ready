@@ -47,7 +47,7 @@ with st.sidebar:
                 st.rerun()
             else:
                 st.error(msg)
-        st.link_button("Buy a license - $19", "https://gumroad.com",  # TODO: your product URL
+        st.link_button("Buy a license - $19", "https://valorixn.gumroad.com/l/dkyvwb",  # TODO: your product URL
                        use_container_width=True)
 
     st.divider()
