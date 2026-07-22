@@ -1,0 +1,422 @@
+Exported from LegacyPOS v2.3
+
+Order Date,Product Name,Qty,Unit Price,Total Amount,Customer,Category,Country
+24 May 2026,USB-C Hub,1,49.5,49.50 USD,Zenith Ltd,Electronics,USA
+2026-04-06,USB-C Hub,10,$49.5,495.00,  Acme Corp  ,Electronics,Saudi Arabia
+05/05/2026,Wireless Mouse,9,24.99,$224.91,Zenith Ltd,Electronics,USA
+09/20/2025,Laptop Stand,6,$39.99,239.94,Zenith Ltd,Electronics,USA
+17 Aug 2025,Laptop Stand,2,39.99,79.98,Oak & Pine Co,Electronics,UAE
+01 Apr 2026,USB-C Hub,7,49.5,$346.50,Delta Retail,Electronics,USA
+07/24/2025,Notebook Set,5,$12.75,$63.75,brightside llc,Stationery,Canada
+03 Jan 2026,Desk Lamp,6,$32.0,192.00,Oak & Pine Co,Home Office,Canada
+08/06/2025,Desk Lamp,9,$32.0,288.00 USD,NORTHWIND TRADERS,Home Office,Canada
+04/12/2026,Notebook Set,11,$12.75,140.25,Zenith Ltd,Stationery,UAE
+11/15/2025,USB-C Hub,4,49.5,198.00 USD,Zenith Ltd,Electronics,Canada
+02/20/2026,Desk Lamp,5,$32.0,$160.00,Oak & Pine Co,Home Office,Saudi Arabia
+2026-01-21,Gel Pens 10pk,4,8.99,$35.96,brightside llc,Stationery,UK
+05/18/2026,Desk Lamp,11,$32.0,352.00,Summit Goods,Home Office,Saudi Arabia
+11/06/2025,Wireless Mouse,11,$24.99,274.89 USD,Oak & Pine Co,Electronics,USA
+2025-11-28,Laptop Stand,3,$39.99,119.97,Oak & Pine Co,Electronics,Saudi Arabia
+2025-08-24,Standing Desk Mat,11,$58.9,647.90 USD,NORTHWIND TRADERS,Home Office,Saudi Arabia
+03/29/2026,Wireless Mouse,10,24.99,249.90,Acme Corp,Electronics,Germany
+2025-10-31,Wireless Mouse,4,$24.99,99.96 USD,brightside llc,Electronics,Saudi Arabia
+03 Sep 2025,Desk Lamp,11,$32.0,352.00,Oak & Pine Co,Home Office,UAE
+17 Oct 2025,Notebook Set,12,12.75,153.00,Delta Retail,Stationery,UAE
+2025-08-31,Notebook Set,4,12.75,$51.00,Acme Corp,Stationery,Saudi Arabia
+2025-10-21,Wireless Mouse,2,$24.99,49.98 USD,  Zenith Ltd  ,Electronics,Germany
+06 Aug 2025,Notebook Set,5,12.75,63.75 USD,Zenith Ltd,Stationery,Saudi Arabia
+22 Apr 2026,Monitor Arm,4,89.0,356.00,  Zenith Ltd  ,Electronics,UAE
+29 Dec 2025,Laptop Stand,7,$39.99,279.93,  brightside llc  ,Electronics,Germany
+08/25/2025,Notebook Set,4,12.75,$51.00,NORTHWIND TRADERS,Stationery,UAE
+05 Nov 2025,USB-C Hub,8,$49.5,396.00 USD,Acme Corp,Electronics,USA
+08/17/2025,Notebook Set,3,12.75,38.25,Blue Harbor Inc,Stationery,USA
+23 Sep 2025,Laptop Stand,1,39.99,39.99,Blue Harbor Inc,Electronics,Canada
+11 Apr 2026,Monitor Arm,3,89.0,$267.00,Zenith Ltd,Electronics,Canada
+04 Apr 2026,Wireless Mouse,12,$24.99,299.88,Acme Corp,Electronics,Saudi Arabia
+19 Sep 2025,Wireless Mouse,9,$24.99,$224.91,brightside llc,Electronics,UK
+23 Jan 2026,USB-C Hub,10,$49.5,$495.00,brightside llc,Electronics,Saudi Arabia
+,,,,,,,
+2026-03-25,Gel Pens 10pk,5,8.99,$44.95,Zenith Ltd,Stationery,Canada
+27 May 2026,Standing Desk Mat,8,$58.9,471.20,Acme Corp,Home Office,USA
+2025-08-07,Notebook Set,9,$12.75,114.75,Delta Retail,Stationery,Germany
+23 Nov 2025,Desk Lamp,8,32.0,256.00 USD,Acme Corp,Home Office,Germany
+23 Aug 2025,Desk Lamp,5,$32.0,$160.00,NORTHWIND TRADERS,Home Office,UK
+2025-12-23,Notebook Set,11,12.75,140.25 USD,Blue Harbor Inc,Stationery,USA
+21 May 2026,Laptop Stand,5,$39.99,$199.95,Delta Retail,Electronics,Germany
+21 Sep 2025,Monitor Arm,9,89.0,801.00 USD,Acme Corp,Electronics,UK
+04/06/2026,Wireless Mouse,6,$24.99,149.94 USD,Summit Goods,Electronics,Germany
+21 Jul 2025,Gel Pens 10pk,4,$8.99,35.96 USD,brightside llc,Stationery,UAE
+14 May 2026,Desk Lamp,4,$32.0,$128.00,  Summit Goods  ,Home Office,Germany
+01/27/2026,Notebook Set,5,$12.75,$63.75,Summit Goods,Stationery,UK
+2025-10-11,Monitor Arm,6,$89.0,534.00,  Zenith Ltd  ,Electronics,UAE
+16 Dec 2025,Standing Desk Mat,2,58.9,117.80,Summit Goods,Home Office,Germany
+07/15/2025,USB-C Hub,5,49.5,$247.50,Acme Corp,Electronics,Germany
+2025-13-45,Mystery Item,two,??,N/A,,,
+2025-12-08,Laptop Stand,10,$39.99,399.90 USD,Summit Goods,Electronics,Germany
+23 Jul 2025,Laptop Stand,1,$39.99,39.99 USD,Delta Retail,Electronics,Germany
+05/16/2026,Gel Pens 10pk,11,8.99,$98.89,Oak & Pine Co,Stationery,UAE
+11/29/2025,Desk Lamp,4,32.0,128.00,NORTHWIND TRADERS,Home Office,UAE
+07 Apr 2026,Wireless Mouse,5,$24.99,124.95,Summit Goods,Electronics,Canada
+12 Dec 2025,Monitor Arm,8,$89.0,712.00,Blue Harbor Inc,Electronics,UK
+,,,,,,,
+2025-08-13,Standing Desk Mat,9,58.9,530.10 USD,brightside llc,Home Office,Canada
+12/06/2025,Notebook Set,4,$12.75,$51.00,Acme Corp,Stationery,Saudi Arabia
+2025-08-07,Monitor Arm,7,$89.0,623.00 USD,Summit Goods,Electronics,UK
+2025-07-03,USB-C Hub,7,$49.5,$346.50,  Blue Harbor Inc  ,Electronics,USA
+19 Feb 2026,Desk Lamp,8,32.0,256.00 USD,Blue Harbor Inc,Home Office,Saudi Arabia
+2026-02-04,Monitor Arm,3,89.0,267.00 USD,Blue Harbor Inc,Electronics,Canada
+11/19/2025,Monitor Arm,11,89.0,$979.00,  Blue Harbor Inc  ,Electronics,UK
+11/17/2025,Gel Pens 10pk,6,$8.99,53.94 USD,NORTHWIND TRADERS,Stationery,Canada
+09/17/2025,Notebook Set,2,12.75,25.50,Delta Retail,Stationery,USA
+10/14/2025,Laptop Stand,7,$39.99,279.93 USD,Summit Goods,Electronics,Germany
+01/16/2026,Laptop Stand,9,$39.99,359.91 USD,Blue Harbor Inc,Electronics,UAE
+2025-07-15,Laptop Stand,6,39.99,239.94 USD,NORTHWIND TRADERS,Electronics,Saudi Arabia
+2026-03-31,Wireless Mouse,7,$24.99,174.93 USD,brightside llc,Electronics,UAE
+10/02/2025,Wireless Mouse,5,24.99,124.95,Zenith Ltd,Electronics,UAE
+2025-11-20,Laptop Stand,5,39.99,$199.95,Acme Corp,Electronics,Germany
+2025-10-23,USB-C Hub,11,$49.5,$544.50,Zenith Ltd,Electronics,Saudi Arabia
+09/17/2025,Notebook Set,3,$12.75,38.25,Zenith Ltd,Stationery,Germany
+24 Sep 2025,USB-C Hub,3,$49.5,148.50,Acme Corp,Electronics,Canada
+01/09/2026,Laptop Stand,12,$39.99,$479.88,Zenith Ltd,Electronics,Canada
+2026-05-04,USB-C Hub,10,49.5,$495.00,Summit Goods,Electronics,Saudi Arabia
+22 Dec 2025,Wireless Mouse,7,$24.99,174.93,Summit Goods,Electronics,UAE
+17 Sep 2025,Laptop Stand,3,39.99,119.97 USD,Blue Harbor Inc,Electronics,Saudi Arabia
+11/15/2025,Gel Pens 10pk,4,8.99,$35.96,Blue Harbor Inc,Stationery,Saudi Arabia
+2026-05-09,Laptop Stand,6,39.99,$239.94,Delta Retail,Electronics,Germany
+2025-11-10,Gel Pens 10pk,5,8.99,44.95 USD,Acme Corp,Stationery,USA
+11/01/2025,Laptop Stand,8,$39.99,319.92 USD,Blue Harbor Inc,Electronics,UAE
+09 Jul 2025,USB-C Hub,5,49.5,$247.50,Zenith Ltd,Electronics,Germany
+02/28/2026,Gel Pens 10pk,7,8.99,62.93 USD,Delta Retail,Stationery,Germany
+06 Nov 2025,Notebook Set,2,$12.75,25.50 USD,Delta Retail,Stationery,Canada
+03 Oct 2025,Notebook Set,4,12.75,51.00 USD,Oak & Pine Co,Stationery,Saudi Arabia
+2025-11-22,USB-C Hub,4,$49.5,198.00,Delta Retail,Electronics,Canada
+2026-03-31,Desk Lamp,5,$32.0,$160.00,Oak & Pine Co,Home Office,Canada
+03/09/2026,USB-C Hub,1,49.5,49.50 USD,Blue Harbor Inc,Electronics,UK
+27 Jul 2025,Standing Desk Mat,8,$58.9,$471.20,Summit Goods,Home Office,Canada
+2025-07-28,Desk Lamp,3,32.0,96.00 USD,brightside llc,Home Office,Saudi Arabia
+30 Jan 2026,Notebook Set,9,12.75,114.75,Blue Harbor Inc,Stationery,UAE
+12/04/2025,Wireless Mouse,10,$24.99,249.90 USD,Zenith Ltd,Electronics,Canada
+08/11/2025,Desk Lamp,4,$32.0,$128.00,  NORTHWIND TRADERS  ,Home Office,Canada
+01 May 2026,Monitor Arm,5,$89.0,$445.00,Oak & Pine Co,Electronics,UAE
+2025-08-06,Notebook Set,5,$12.75,63.75 USD,Summit Goods,Stationery,Canada
+15 Sep 2025,Standing Desk Mat,3,$58.9,$176.70,NORTHWIND TRADERS,Home Office,Canada
+04/18/2026,Standing Desk Mat,8,58.9,$471.20,Oak & Pine Co,Home Office,Saudi Arabia
+03 Apr 2026,Monitor Arm,8,$89.0,$712.00,Summit Goods,Electronics,Germany
+2025-07-14,USB-C Hub,4,$49.5,198.00 USD,Oak & Pine Co,Electronics,UAE
+03/23/2026,Monitor Arm,5,89.0,$445.00,Blue Harbor Inc,Electronics,Germany
+26 Jan 2026,Gel Pens 10pk,6,$8.99,53.94 USD,NORTHWIND TRADERS,Stationery,UAE
+11/25/2025,Laptop Stand,9,39.99,$359.91,brightside llc,Electronics,USA
+23 Jan 2026,Wireless Mouse,11,24.99,274.89 USD,  Summit Goods  ,Electronics,Germany
+2026-05-15,Monitor Arm,11,$89.0,979.00,Zenith Ltd,Electronics,Germany
+2026-02-10,Monitor Arm,2,$89.0,$178.00,NORTHWIND TRADERS,Electronics,Saudi Arabia
+2026-01-25,USB-C Hub,4,49.5,$198.00,brightside llc,Electronics,UAE
+2025-11-27,Standing Desk Mat,7,58.9,412.30,Zenith Ltd,Home Office,UAE
+06 Oct 2025,Desk Lamp,2,32.0,64.00,Delta Retail,Home Office,Germany
+07/02/2025,Standing Desk Mat,12,58.9,706.80,NORTHWIND TRADERS,Home Office,Germany
+2025-12-18,Laptop Stand,8,$39.99,319.92,Zenith Ltd,Electronics,UAE
+23 Jul 2025,Gel Pens 10pk,12,8.99,107.88,Summit Goods,Stationery,UK
+03/11/2026,Wireless Mouse,3,24.99,74.97 USD,brightside llc,Electronics,USA
+2026-03-27,Monitor Arm,1,$89.0,89.00 USD,Summit Goods,Electronics,USA
+26 Feb 2026,Standing Desk Mat,6,58.9,353.40 USD,brightside llc,Home Office,Saudi Arabia
+2026-01-11,Gel Pens 10pk,11,8.99,98.89 USD,Acme Corp,Stationery,Canada
+25 Nov 2025,Notebook Set,12,12.75,$153.00,brightside llc,Stationery,USA
+2026-02-13,Desk Lamp,12,$32.0,384.00,Acme Corp,Home Office,Germany
+2025-12-31,Gel Pens 10pk,7,$8.99,$62.93,Summit Goods,Stationery,UK
+2025-09-28,USB-C Hub,10,$49.5,495.00,Blue Harbor Inc,Electronics,UK
+22 Feb 2026,Standing Desk Mat,8,$58.9,471.20,Blue Harbor Inc,Home Office,Saudi Arabia
+09/19/2025,USB-C Hub,8,49.5,396.00,Summit Goods,Electronics,Germany
+10 Oct 2025,Laptop Stand,8,$39.99,$319.92,Summit Goods,Electronics,Germany
+29 Nov 2025,Wireless Mouse,11,24.99,274.89,Acme Corp,Electronics,Canada
+26 Jul 2025,Monitor Arm,5,89.0,$445.00,Zenith Ltd,Electronics,Germany
+2025-09-09,USB-C Hub,11,$49.5,544.50 USD,Oak & Pine Co,Electronics,Saudi Arabia
+2026-01-03,Desk Lamp,2,32.0,64.00,Summit Goods,Home Office,Saudi Arabia
+01/04/2026,Standing Desk Mat,3,58.9,176.70,Oak & Pine Co,Home Office,USA
+02/25/2026,USB-C Hub,3,49.5,$148.50,  Delta Retail  ,Electronics,USA
+11/13/2025,USB-C Hub,8,49.5,396.00,Summit Goods,Electronics,USA
+28 Oct 2025,Monitor Arm,1,89.0,89.00 USD,Zenith Ltd,Electronics,UAE
+12/02/2025,Laptop Stand,2,$39.99,$79.98,Acme Corp,Electronics,USA
+,,,,,,,
+19 Aug 2025,Notebook Set,9,12.75,$114.75,Blue Harbor Inc,Stationery,Canada
+04/03/2026,Laptop Stand,10,$39.99,399.90 USD,Summit Goods,Electronics,Saudi Arabia
+2026-01-25,Standing Desk Mat,1,58.9,58.90 USD,Zenith Ltd,Home Office,Germany
+2025-08-20,Gel Pens 10pk,9,8.99,80.91 USD,Acme Corp,Stationery,USA
+2026-02-18,USB-C Hub,11,$49.5,$544.50,Acme Corp,Electronics,UK
+2026-04-16,Notebook Set,2,$12.75,25.50 USD,Zenith Ltd,Stationery,Germany
+2025-09-14,Wireless Mouse,5,$24.99,$124.95,Oak & Pine Co,Electronics,Canada
+07/14/2025,Desk Lamp,1,$32.0,32.00,  Delta Retail  ,Home Office,USA
+09/03/2025,Laptop Stand,9,$39.99,$359.91,Blue Harbor Inc,Electronics,Saudi Arabia
+30 Apr 2026,USB-C Hub,8,$49.5,396.00 USD,Acme Corp,Electronics,Saudi Arabia
+12/02/2025,Monitor Arm,11,$89.0,$979.00,Blue Harbor Inc,Electronics,Canada
+2025-08-25,Monitor Arm,12,$89.0,1068.00,brightside llc,Electronics,USA
+03 Sep 2025,Standing Desk Mat,10,58.9,589.00 USD,Summit Goods,Home Office,Germany
+2026-02-18,Laptop Stand,2,$39.99,79.98 USD,Zenith Ltd,Electronics,UAE
+21 Dec 2025,Monitor Arm,7,$89.0,623.00,Delta Retail,Electronics,Germany
+2026-01-08,Desk Lamp,11,$32.0,352.00,brightside llc,Home Office,UAE
+08/19/2025,Gel Pens 10pk,3,$8.99,26.97 USD,Delta Retail,Stationery,Germany
+02 Feb 2026,Wireless Mouse,5,24.99,124.95 USD,Delta Retail,Electronics,UK
+09/18/2025,Monitor Arm,4,89.0,$356.00,Delta Retail,Electronics,Saudi Arabia
+10/24/2025,Laptop Stand,9,$39.99,359.91 USD,  Oak & Pine Co  ,Electronics,Canada
+12/06/2025,Gel Pens 10pk,6,$8.99,$53.94,NORTHWIND TRADERS,Stationery,USA
+09/11/2025,Wireless Mouse,2,$24.99,49.98 USD,Summit Goods,Electronics,UK
+06 Jan 2026,Standing Desk Mat,12,$58.9,706.80,Acme Corp,Home Office,USA
+08/11/2025,Standing Desk Mat,8,58.9,471.20 USD,Blue Harbor Inc,Home Office,Germany
+19 Oct 2025,USB-C Hub,6,$49.5,297.00,Oak & Pine Co,Electronics,UAE
+03/27/2026,Standing Desk Mat,1,58.9,$58.90,  Acme Corp  ,Home Office,UK
+09/09/2025,Standing Desk Mat,5,$58.9,294.50,Acme Corp,Home Office,UK
+05 Sep 2025,Laptop Stand,9,$39.99,359.91 USD,  Delta Retail  ,Electronics,USA
+09 Feb 2026,Wireless Mouse,8,24.99,$199.92,Summit Goods,Electronics,Canada
+30 Jan 2026,Standing Desk Mat,2,$58.9,117.80,Delta Retail,Home Office,UAE
+02 Jan 2026,USB-C Hub,7,$49.5,$346.50,Summit Goods,Electronics,USA
+2026-01-19,Standing Desk Mat,12,$58.9,706.80,Delta Retail,Home Office,Saudi Arabia
+21 May 2026,USB-C Hub,9,$49.5,445.50 USD,Delta Retail,Electronics,UK
+29 Oct 2025,USB-C Hub,3,$49.5,148.50,NORTHWIND TRADERS,Electronics,USA
+29 Sep 2025,Monitor Arm,8,89.0,712.00 USD,Delta Retail,Electronics,Germany
+16 Sep 2025,Monitor Arm,2,89.0,178.00,Oak & Pine Co,Electronics,USA
+12/28/2025,USB-C Hub,5,49.5,247.50,  Acme Corp  ,Electronics,USA
+27 May 2026,USB-C Hub,10,49.5,495.00 USD,Blue Harbor Inc,Electronics,USA
+02/16/2026,Notebook Set,6,12.75,76.50 USD,NORTHWIND TRADERS,Stationery,USA
+12/23/2025,USB-C Hub,9,$49.5,445.50 USD,Acme Corp,Electronics,UAE
+03/26/2026,Desk Lamp,6,32.0,192.00,Summit Goods,Home Office,Canada
+03 May 2026,Wireless Mouse,11,24.99,274.89 USD,brightside llc,Electronics,Canada
+14 Jan 2026,Standing Desk Mat,5,$58.9,294.50 USD,  Delta Retail  ,Home Office,UK
+2025-12-27,Standing Desk Mat,11,58.9,647.90 USD,NORTHWIND TRADERS,Home Office,Germany
+04/13/2026,Laptop Stand,11,$39.99,439.89,brightside llc,Electronics,Saudi Arabia
+01/02/2026,Wireless Mouse,6,$24.99,149.94,Zenith Ltd,Electronics,UK
+24 Oct 2025,Desk Lamp,3,32.0,$96.00,brightside llc,Home Office,Canada
+2026-03-27,Wireless Mouse,11,$24.99,274.89,Summit Goods,Electronics,Canada
+,,,,,,,
+16 May 2026,Desk Lamp,12,$32.0,384.00,Summit Goods,Home Office,UK
+02/13/2026,Standing Desk Mat,12,$58.9,706.80,Zenith Ltd,Home Office,UK
+2026-01-05,Monitor Arm,8,89.0,712.00,Summit Goods,Electronics,Saudi Arabia
+2025-09-09,Standing Desk Mat,1,58.9,58.90 USD,Delta Retail,Home Office,Canada
+22 Mar 2026,USB-C Hub,5,$49.5,$247.50,Oak & Pine Co,Electronics,UK
+02/09/2026,USB-C Hub,4,49.5,198.00,Acme Corp,Electronics,Saudi Arabia
+2026-01-08,Notebook Set,7,12.75,$89.25,  Zenith Ltd  ,Stationery,Canada
+2025-12-19,Desk Lamp,3,32.0,$96.00,Blue Harbor Inc,Home Office,Canada
+2026-02-26,Monitor Arm,10,$89.0,$890.00,Acme Corp,Electronics,Saudi Arabia
+2026-05-08,Laptop Stand,2,$39.99,79.98,Oak & Pine Co,Electronics,UAE
+24 May 2026,Monitor Arm,2,89.0,$178.00,Acme Corp,Electronics,UK
+2025-09-12,Standing Desk Mat,7,58.9,$412.30,Zenith Ltd,Home Office,Canada
+2025-08-13,Gel Pens 10pk,2,$8.99,17.98 USD,Summit Goods,Stationery,Canada
+01/15/2026,Gel Pens 10pk,5,$8.99,44.95 USD,Delta Retail,Stationery,UK
+18 May 2026,USB-C Hub,10,49.5,495.00 USD,  NORTHWIND TRADERS  ,Electronics,Germany
+2026-05-26,Desk Lamp,11,32.0,352.00,NORTHWIND TRADERS,Home Office,Canada
+02/20/2026,Wireless Mouse,5,$24.99,$124.95,Zenith Ltd,Electronics,Germany
+2026-03-21,Laptop Stand,9,39.99,359.91,Acme Corp,Electronics,Germany
+12/30/2025,Wireless Mouse,11,24.99,274.89,brightside llc,Electronics,UAE
+11 Feb 2026,Laptop Stand,6,39.99,$239.94,Blue Harbor Inc,Electronics,Germany
+2025-08-12,Laptop Stand,2,$39.99,79.98,Oak & Pine Co,Electronics,Germany
+11/29/2025,Standing Desk Mat,8,58.9,471.20 USD,NORTHWIND TRADERS,Home Office,UAE
+22 Jul 2025,Gel Pens 10pk,10,8.99,89.90,  Acme Corp  ,Stationery,UAE
+2026-01-03,Desk Lamp,1,32.0,$32.00,Acme Corp,Home Office,Canada
+01/04/2026,Gel Pens 10pk,7,$8.99,62.93 USD,NORTHWIND TRADERS,Stationery,Germany
+02/13/2026,USB-C Hub,10,49.5,$495.00,Summit Goods,Electronics,UK
+2025-08-28,Wireless Mouse,12,24.99,$299.88,Summit Goods,Electronics,Germany
+2025-11-11,Monitor Arm,4,89.0,356.00 USD,Blue Harbor Inc,Electronics,USA
+17 Feb 2026,Desk Lamp,12,$32.0,384.00,Delta Retail,Home Office,USA
+2026-04-08,Standing Desk Mat,5,$58.9,$294.50,Delta Retail,Home Office,UK
+10 Sep 2025,Notebook Set,8,12.75,$102.00,Delta Retail,Stationery,UK
+05/10/2026,USB-C Hub,2,49.5,99.00,Blue Harbor Inc,Electronics,Saudi Arabia
+07 Aug 2025,Desk Lamp,6,$32.0,192.00 USD,Blue Harbor Inc,Home Office,Germany
+09/04/2025,Desk Lamp,3,$32.0,96.00,brightside llc,Home Office,UK
+09/21/2025,Gel Pens 10pk,12,8.99,$107.88,Oak & Pine Co,Stationery,UK
+2026-05-22,Standing Desk Mat,3,58.9,176.70 USD,brightside llc,Home Office,Saudi Arabia
+2026-04-24,Desk Lamp,3,32.0,96.00 USD,Acme Corp,Home Office,USA
+24 Jul 2025,Standing Desk Mat,11,58.9,$647.90,Acme Corp,Home Office,Saudi Arabia
+26 Nov 2025,Standing Desk Mat,8,58.9,$471.20,Oak & Pine Co,Home Office,USA
+2025-09-19,Monitor Arm,7,89.0,623.00,Zenith Ltd,Electronics,Germany
+12/11/2025,Gel Pens 10pk,7,8.99,$62.93,brightside llc,Stationery,USA
+11/14/2025,Monitor Arm,4,$89.0,$356.00,Acme Corp,Electronics,Saudi Arabia
+01/31/2026,Notebook Set,3,12.75,38.25,Zenith Ltd,Stationery,Saudi Arabia
+25 Feb 2026,Monitor Arm,5,$89.0,445.00,brightside llc,Electronics,UAE
+01 Nov 2025,Notebook Set,10,$12.75,127.50,Acme Corp,Stationery,Canada
+02/26/2026,Standing Desk Mat,9,$58.9,$530.10,Summit Goods,Home Office,Canada
+2026-01-04,Laptop Stand,6,39.99,$239.94,Acme Corp,Electronics,Germany
+10 Apr 2026,Standing Desk Mat,2,58.9,117.80,Oak & Pine Co,Home Office,Canada
+05/09/2026,USB-C Hub,3,49.5,$148.50,Delta Retail,Electronics,Saudi Arabia
+2026-01-04,Desk Lamp,4,32.0,128.00 USD,  Acme Corp  ,Home Office,Canada
+18 Dec 2025,Monitor Arm,9,$89.0,801.00,NORTHWIND TRADERS,Electronics,Germany
+22 Sep 2025,Laptop Stand,10,39.99,399.90 USD,Delta Retail,Electronics,Saudi Arabia
+03/08/2026,Standing Desk Mat,8,58.9,$471.20,Delta Retail,Home Office,Saudi Arabia
+05 Dec 2025,Wireless Mouse,10,24.99,249.90,Zenith Ltd,Electronics,UAE
+26 Sep 2025,Laptop Stand,3,$39.99,119.97 USD,Acme Corp,Electronics,USA
+2025-10-06,Wireless Mouse,8,24.99,199.92,NORTHWIND TRADERS,Electronics,UAE
+14 Mar 2026,Monitor Arm,12,$89.0,"1,068.00 USD",NORTHWIND TRADERS,Electronics,Germany
+02 Mar 2026,Laptop Stand,6,39.99,$239.94,Delta Retail,Electronics,Canada
+05/26/2026,Standing Desk Mat,10,$58.9,589.00,Zenith Ltd,Home Office,UK
+30 Nov 2025,Standing Desk Mat,12,58.9,$706.80,Delta Retail,Home Office,Canada
+2025-11-18,Standing Desk Mat,2,58.9,117.80 USD,Summit Goods,Home Office,Germany
+22 Jul 2025,Standing Desk Mat,12,58.9,$706.80,Blue Harbor Inc,Home Office,UAE
+18 Oct 2025,Notebook Set,9,12.75,114.75,NORTHWIND TRADERS,Stationery,Saudi Arabia
+10/31/2025,Notebook Set,1,$12.75,12.75 USD,  Zenith Ltd  ,Stationery,Germany
+02/27/2026,USB-C Hub,11,$49.5,$544.50,NORTHWIND TRADERS,Electronics,UAE
+2025-10-11,Standing Desk Mat,6,$58.9,353.40,brightside llc,Home Office,Saudi Arabia
+2025-07-20,Desk Lamp,7,$32.0,$224.00,Summit Goods,Home Office,Canada
+26 Nov 2025,Wireless Mouse,1,$24.99,24.99,Delta Retail,Electronics,Saudi Arabia
+2026-03-26,Monitor Arm,3,89.0,267.00 USD,Oak & Pine Co,Electronics,Germany
+09/22/2025,Monitor Arm,11,$89.0,979.00,Acme Corp,Electronics,Saudi Arabia
+2025-10-07,Desk Lamp,10,32.0,320.00 USD,Summit Goods,Home Office,UAE
+08/18/2025,Desk Lamp,3,32.0,96.00,  Zenith Ltd  ,Home Office,UK
+14 Feb 2026,Standing Desk Mat,6,$58.9,353.40,Oak & Pine Co,Home Office,UK
+01 Aug 2025,USB-C Hub,8,$49.5,396.00,Summit Goods,Electronics,Germany
+08/30/2025,Standing Desk Mat,6,$58.9,353.40 USD,Zenith Ltd,Home Office,UK
+18 Feb 2026,Gel Pens 10pk,7,8.99,62.93 USD,Zenith Ltd,Stationery,Saudi Arabia
+2025-08-11,Monitor Arm,9,89.0,801.00 USD,brightside llc,Electronics,USA
+07 Apr 2026,Notebook Set,10,$12.75,127.50 USD,NORTHWIND TRADERS,Stationery,UAE
+08/29/2025,Notebook Set,12,12.75,153.00 USD,brightside llc,Stationery,USA
+18 Feb 2026,Desk Lamp,9,32.0,288.00,Acme Corp,Home Office,Germany
+07/12/2025,Laptop Stand,5,$39.99,$199.95,  brightside llc  ,Electronics,Canada
+2025-08-02,Wireless Mouse,2,$24.99,49.98,Oak & Pine Co,Electronics,Canada
+27 May 2026,Laptop Stand,6,39.99,239.94,Summit Goods,Electronics,Canada
+04/03/2026,Desk Lamp,11,$32.0,352.00,NORTHWIND TRADERS,Home Office,Saudi Arabia
+04 Sep 2025,Notebook Set,1,12.75,$12.75,Blue Harbor Inc,Stationery,UAE
+2026-03-30,Laptop Stand,4,39.99,$159.96,Delta Retail,Electronics,Canada
+2025-08-27,Wireless Mouse,11,$24.99,274.89,Zenith Ltd,Electronics,Saudi Arabia
+07/18/2025,Monitor Arm,10,$89.0,890.00 USD,Zenith Ltd,Electronics,UAE
+28 Oct 2025,Notebook Set,1,12.75,$12.75,Zenith Ltd,Stationery,Saudi Arabia
+12/11/2025,Gel Pens 10pk,4,$8.99,35.96,Zenith Ltd,Stationery,USA
+04/12/2026,Desk Lamp,11,32.0,352.00 USD,  Blue Harbor Inc  ,Home Office,Canada
+2026-01-12,Gel Pens 10pk,12,8.99,107.88,NORTHWIND TRADERS,Stationery,Saudi Arabia
+28 Feb 2026,Notebook Set,4,$12.75,51.00,Blue Harbor Inc,Stationery,UAE
+2026-01-30,Desk Lamp,7,32.0,$224.00,Zenith Ltd,Home Office,UAE
+06 Jan 2026,USB-C Hub,9,$49.5,445.50 USD,Acme Corp,Electronics,Saudi Arabia
+05/05/2026,Wireless Mouse,2,$24.99,$49.98,Blue Harbor Inc,Electronics,Germany
+08 Jul 2025,Notebook Set,4,$12.75,51.00 USD,Blue Harbor Inc,Stationery,Saudi Arabia
+13 Oct 2025,Laptop Stand,4,39.99,159.96 USD,Oak & Pine Co,Electronics,Canada
+31 Dec 2025,Standing Desk Mat,5,58.9,294.50,  Blue Harbor Inc  ,Home Office,UAE
+2025-12-11,Notebook Set,6,12.75,76.50,Acme Corp,Stationery,Canada
+09/13/2025,Wireless Mouse,5,24.99,124.95 USD,Oak & Pine Co,Electronics,UK
+01/11/2026,Notebook Set,8,12.75,102.00 USD,Oak & Pine Co,Stationery,Canada
+25 May 2026,Monitor Arm,8,89.0,$712.00,NORTHWIND TRADERS,Electronics,UAE
+10/03/2025,Wireless Mouse,9,$24.99,$224.91,Acme Corp,Electronics,UK
+05/19/2026,Notebook Set,2,$12.75,25.50 USD,Acme Corp,Stationery,Germany
+07/31/2025,Monitor Arm,11,$89.0,979.00,Acme Corp,Electronics,USA
+2025-07-09,Standing Desk Mat,9,$58.9,530.10,Summit Goods,Home Office,USA
+08/19/2025,Desk Lamp,4,32.0,$128.00,Delta Retail,Home Office,USA
+2026-01-08,Laptop Stand,8,$39.99,319.92 USD,Zenith Ltd,Electronics,Canada
+2025-07-17,USB-C Hub,7,49.5,346.50,  Blue Harbor Inc  ,Electronics,Canada
+2025-09-26,USB-C Hub,8,49.5,396.00,brightside llc,Electronics,UK
+17 Oct 2025,Monitor Arm,5,$89.0,$445.00,Oak & Pine Co,Electronics,Canada
+17 Jul 2025,Desk Lamp,6,$32.0,$192.00,NORTHWIND TRADERS,Home Office,UAE
+09 Aug 2025,Standing Desk Mat,3,$58.9,176.70 USD,Summit Goods,Home Office,Germany
+01/13/2026,Desk Lamp,12,$32.0,384.00 USD,  Delta Retail  ,Home Office,UK
+08/08/2025,Gel Pens 10pk,10,8.99,89.90 USD,  Delta Retail  ,Stationery,UAE
+09 Mar 2026,Notebook Set,6,12.75,76.50 USD,Summit Goods,Stationery,Canada
+2026-01-11,USB-C Hub,10,$49.5,495.00,  brightside llc  ,Electronics,UAE
+2026-05-21,Desk Lamp,12,32.0,384.00,Delta Retail,Home Office,Germany
+02/13/2026,Gel Pens 10pk,5,$8.99,$44.95,brightside llc,Stationery,Saudi Arabia
+11 Apr 2026,Laptop Stand,2,$39.99,$79.98,Delta Retail,Electronics,Saudi Arabia
+14 Dec 2025,Laptop Stand,1,39.99,39.99,Summit Goods,Electronics,Saudi Arabia
+11/02/2025,Desk Lamp,11,$32.0,352.00,NORTHWIND TRADERS,Home Office,UAE
+2025-09-13,USB-C Hub,3,49.5,148.50,Summit Goods,Electronics,Germany
+2025-11-06,Notebook Set,12,12.75,153.00 USD,Zenith Ltd,Stationery,Germany
+07/04/2025,Laptop Stand,6,39.99,239.94 USD,Delta Retail,Electronics,Canada
+05/01/2026,Desk Lamp,5,$32.0,160.00,Blue Harbor Inc,Home Office,Germany
+11/27/2025,Monitor Arm,10,89.0,$890.00,Summit Goods,Electronics,Germany
+08/28/2025,Notebook Set,10,$12.75,127.50 USD,Acme Corp,Stationery,Canada
+2025-10-16,Monitor Arm,5,$89.0,445.00 USD,Summit Goods,Electronics,Canada
+2025-12-03,Notebook Set,5,$12.75,63.75 USD,Summit Goods,Stationery,UAE
+05/03/2026,Monitor Arm,10,89.0,890.00,Acme Corp,Electronics,Canada
+2026-04-01,USB-C Hub,2,49.5,$99.00,NORTHWIND TRADERS,Electronics,Saudi Arabia
+2026-05-27,Laptop Stand,6,$39.99,239.94,  Acme Corp  ,Electronics,Saudi Arabia
+23 Mar 2026,Notebook Set,8,12.75,102.00,Blue Harbor Inc,Stationery,Canada
+2026-03-14,Desk Lamp,6,32.0,$192.00,brightside llc,Home Office,USA
+09/11/2025,Gel Pens 10pk,5,8.99,44.95,Zenith Ltd,Stationery,UAE
+2025-08-19,Monitor Arm,12,89.0,"1,068.00 USD",  Delta Retail  ,Electronics,Canada
+28 Aug 2025,Wireless Mouse,6,$24.99,149.94 USD,NORTHWIND TRADERS,Electronics,UK
+2026-03-22,Desk Lamp,9,32.0,$288.00,Summit Goods,Home Office,UAE
+19 May 2026,Desk Lamp,3,32.0,96.00 USD,  Summit Goods  ,Home Office,UK
+16 Feb 2026,Laptop Stand,7,$39.99,$279.93,Zenith Ltd,Electronics,USA
+2026-04-22,USB-C Hub,9,49.5,$445.50,Delta Retail,Electronics,Germany
+03/08/2026,Gel Pens 10pk,10,8.99,89.90,brightside llc,Stationery,Saudi Arabia
+2025-09-27,Standing Desk Mat,10,$58.9,589.00 USD,NORTHWIND TRADERS,Home Office,Germany
+2025-08-29,Desk Lamp,6,$32.0,192.00 USD,Summit Goods,Home Office,Saudi Arabia
+2026-01-13,Laptop Stand,3,$39.99,119.97,NORTHWIND TRADERS,Electronics,UK
+2025-12-09,Monitor Arm,10,89.0,$890.00,Acme Corp,Electronics,UAE
+04/14/2026,Monitor Arm,7,89.0,623.00 USD,Summit Goods,Electronics,UAE
+2025-09-24,USB-C Hub,10,$49.5,$495.00,  Oak & Pine Co  ,Electronics,Saudi Arabia
+11/25/2025,Desk Lamp,8,32.0,256.00 USD,brightside llc,Home Office,Saudi Arabia
+04 Jan 2026,Wireless Mouse,12,$24.99,299.88,Summit Goods,Electronics,UK
+2025-11-30,Wireless Mouse,8,24.99,199.92,brightside llc,Electronics,UK
+2025-10-16,Gel Pens 10pk,12,8.99,107.88 USD,NORTHWIND TRADERS,Stationery,UK
+07/31/2025,Gel Pens 10pk,9,$8.99,80.91,Delta Retail,Stationery,Germany
+04/20/2026,Standing Desk Mat,9,$58.9,530.10 USD,NORTHWIND TRADERS,Home Office,USA
+2025-11-19,Desk Lamp,12,$32.0,$384.00,NORTHWIND TRADERS,Home Office,Canada
+2026-01-18,Monitor Arm,3,89.0,267.00 USD,Summit Goods,Electronics,Canada
+08/17/2025,Laptop Stand,9,39.99,359.91 USD,Delta Retail,Electronics,Germany
+24 Apr 2026,Wireless Mouse,12,24.99,$299.88,Delta Retail,Electronics,UAE
+10/20/2025,Laptop Stand,4,39.99,159.96,Delta Retail,Electronics,Saudi Arabia
+22 Apr 2026,Desk Lamp,10,32.0,320.00,  Acme Corp  ,Home Office,UAE
+07/09/2025,USB-C Hub,3,49.5,148.50,Acme Corp,Electronics,UK
+09/06/2025,Standing Desk Mat,3,$58.9,176.70,Delta Retail,Home Office,Canada
+2025-09-23,Wireless Mouse,7,24.99,174.93 USD,Zenith Ltd,Electronics,Canada
+18 Aug 2025,Wireless Mouse,4,$24.99,99.96,NORTHWIND TRADERS,Electronics,Canada
+02/13/2026,Wireless Mouse,1,24.99,24.99 USD,brightside llc,Electronics,Canada
+2025-09-06,Monitor Arm,2,89.0,$178.00,brightside llc,Electronics,USA
+08 Dec 2025,Gel Pens 10pk,5,8.99,$44.95,NORTHWIND TRADERS,Stationery,UK
+2025-08-05,Wireless Mouse,10,$24.99,249.90 USD,Blue Harbor Inc,Electronics,Canada
+2025-09-16,Laptop Stand,10,39.99,399.90 USD,  Zenith Ltd  ,Electronics,UK
+02 Sep 2025,Laptop Stand,6,39.99,239.94,NORTHWIND TRADERS,Electronics,USA
+05 Nov 2025,Standing Desk Mat,12,58.9,$706.80,Zenith Ltd,Home Office,UK
+2026-01-17,Standing Desk Mat,11,$58.9,$647.90,Blue Harbor Inc,Home Office,UAE
+23 May 2026,USB-C Hub,9,49.5,$445.50,Delta Retail,Electronics,UAE
+,,,,,,,
+2026-01-04,Desk Lamp,8,$32.0,$256.00,  brightside llc  ,Home Office,USA
+2025-07-31,Laptop Stand,9,39.99,359.91,Summit Goods,Electronics,Canada
+2026-04-01,Desk Lamp,5,32.0,$160.00,brightside llc,Home Office,UK
+01 Apr 2026,Gel Pens 10pk,7,$8.99,62.93 USD,Oak & Pine Co,Stationery,UK
+2025-07-30,Notebook Set,2,$12.75,25.50,Blue Harbor Inc,Stationery,Germany
+09/28/2025,USB-C Hub,1,$49.5,49.50 USD,Acme Corp,Electronics,Saudi Arabia
+2026-03-22,Standing Desk Mat,3,$58.9,176.70,Oak & Pine Co,Home Office,USA
+19 Dec 2025,Laptop Stand,5,$39.99,199.95 USD,Oak & Pine Co,Electronics,Canada
+09 Aug 2025,Monitor Arm,8,89.0,712.00 USD,Acme Corp,Electronics,UK
+2026-01-05,Desk Lamp,5,$32.0,$160.00,Zenith Ltd,Home Office,USA
+2025-07-07,Notebook Set,1,12.75,12.75,Summit Goods,Stationery,USA
+04/10/2026,Laptop Stand,4,$39.99,159.96,Summit Goods,Electronics,Germany
+09 Aug 2025,Gel Pens 10pk,2,$8.99,17.98 USD,NORTHWIND TRADERS,Stationery,USA
+01/22/2026,USB-C Hub,8,49.5,396.00,  Delta Retail  ,Electronics,USA
+05 Jan 2026,Notebook Set,5,12.75,63.75 USD,Zenith Ltd,Stationery,UAE
+10/09/2025,Notebook Set,3,12.75,$38.25,Acme Corp,Stationery,Canada
+05 Jul 2025,Gel Pens 10pk,1,8.99,8.99 USD,Oak & Pine Co,Stationery,UK
+2026-01-31,Monitor Arm,1,89.0,$89.00,  brightside llc  ,Electronics,Saudi Arabia
+28 Jan 2026,Gel Pens 10pk,8,$8.99,71.92 USD,brightside llc,Stationery,UAE
+08/08/2025,Wireless Mouse,7,$24.99,174.93 USD,Zenith Ltd,Electronics,UAE
+2025-12-15,Gel Pens 10pk,8,$8.99,71.92,brightside llc,Stationery,Saudi Arabia
+2025-08-25,Desk Lamp,2,32.0,$64.00,Blue Harbor Inc,Home Office,Saudi Arabia
+2025-12-31,Notebook Set,8,12.75,102.00,Oak & Pine Co,Stationery,UK
+12/03/2025,Wireless Mouse,4,$24.99,99.96,brightside llc,Electronics,UAE
+03/20/2026,Wireless Mouse,11,24.99,274.89,  NORTHWIND TRADERS  ,Electronics,UAE
+2026-04-11,Notebook Set,2,$12.75,25.50,NORTHWIND TRADERS,Stationery,UK
+2025-09-05,Notebook Set,7,$12.75,89.25,Oak & Pine Co,Stationery,USA
+08/03/2025,Notebook Set,11,$12.75,140.25,brightside llc,Stationery,USA
+07/22/2025,Monitor Arm,1,89.0,$89.00,Summit Goods,Electronics,Canada
+2026-02-04,Desk Lamp,6,$32.0,$192.00,Oak & Pine Co,Home Office,USA
+05/11/2026,Notebook Set,11,12.75,140.25,Summit Goods,Stationery,USA
+14 Aug 2025,Standing Desk Mat,7,58.9,$412.30,Zenith Ltd,Home Office,UK
+05/19/2026,Wireless Mouse,7,24.99,174.93 USD,Blue Harbor Inc,Electronics,Germany
+2026-04-16,Gel Pens 10pk,7,$8.99,62.93,Acme Corp,Stationery,USA
+2025-11-21,Wireless Mouse,8,24.99,199.92 USD,Zenith Ltd,Electronics,UK
+11/01/2025,Standing Desk Mat,9,$58.9,530.10 USD,Zenith Ltd,Home Office,Germany
+2025-09-27,Desk Lamp,4,32.0,128.00 USD,Delta Retail,Home Office,Canada
+2025-12-28,Desk Lamp,10,32.0,$320.00,Oak & Pine Co,Home Office,USA
+29 Jul 2025,Notebook Set,10,$12.75,$127.50,  Blue Harbor Inc  ,Stationery,UK
+05 Sep 2025,Gel Pens 10pk,12,8.99,$107.88,  Acme Corp  ,Stationery,Canada
+11 Sep 2025,USB-C Hub,9,$49.5,445.50,Delta Retail,Electronics,UAE
+27 Apr 2026,USB-C Hub,6,49.5,297.00,NORTHWIND TRADERS,Electronics,UAE
+24 May 2026,Monitor Arm,11,$89.0,979.00,Delta Retail,Electronics,UK
+2026-01-10,Standing Desk Mat,12,58.9,706.80 USD,NORTHWIND TRADERS,Home Office,Canada
+20 Apr 2026,Laptop Stand,10,$39.99,$399.90,Delta Retail,Electronics,UK
+05/24/2026,USB-C Hub,8,49.5,$396.00,brightside llc,Electronics,UK
+2026-01-13,Laptop Stand,3,$39.99,119.97,NORTHWIND TRADERS,Electronics,UK
+01/27/2026,Notebook Set,5,$12.75,$63.75,Summit Goods,Stationery,UK
+,,,,,,,
+09 Aug 2025,Monitor Arm,8,89.0,712.00 USD,Acme Corp,Electronics,UK
+2025-09-23,Wireless Mouse,7,24.99,174.93 USD,Zenith Ltd,Electronics,Canada
+04/14/2026,Monitor Arm,7,89.0,623.00 USD,Summit Goods,Electronics,UAE
+08/08/2025,Wireless Mouse,7,$24.99,174.93 USD,Zenith Ltd,Electronics,UAE
+03/26/2026,Desk Lamp,6,32.0,192.00,Summit Goods,Home Office,Canada
+2026-01-04,Desk Lamp,4,32.0,128.00 USD,  Acme Corp  ,Home Office,Canada
+01 Apr 2026,USB-C Hub,7,49.5,$346.50,Delta Retail,Electronics,USA
+2026-02-18,USB-C Hub,11,$49.5,$544.50,Acme Corp,Electronics,UK
+06 Oct 2025,Desk Lamp,2,32.0,64.00,Delta Retail,Home Office,Germany
+02/25/2026,USB-C Hub,3,49.5,$148.50,  Delta Retail  ,Electronics,USA
