@@ -9,8 +9,55 @@ from core.cleaner import clean_dataframe, detect_columns, load_file
 from core.excel_report import build_excel
 from core.pdf_report import build_pdf
 
-st.set_page_config(page_title="ReportForge", page_icon="chart_with_upwards_trend",
+st.set_page_config(page_title="ReportForge", page_icon="\U0001F4C8",
                    layout="wide")
+
+ACCENT = "#1F519B"
+ACCENT_DARK = "#163B73"
+LIGHT = "#EEF3FA"
+
+st.markdown(f"""
+<style>
+    #MainMenu, footer, header {{visibility: hidden;}}
+    .block-container {{ padding-top: 1.2rem; max-width: 1100px; }}
+
+    .rf-hero {{
+        background: linear-gradient(135deg, {ACCENT} 0%, {ACCENT_DARK} 100%);
+        border-radius: 14px;
+        padding: 2.1rem 2.4rem;
+        margin-bottom: 1.6rem;
+        color: white;
+    }}
+    .rf-hero h1 {{
+        font-size: 1.9rem; font-weight: 700; margin: 0 0 .4rem 0; color: white;
+    }}
+    .rf-hero p {{
+        font-size: 1.02rem; opacity: .92; margin: 0; max-width: 640px;
+    }}
+
+    div[data-testid="stSidebar"] {{
+        background: #fafbfd; border-right: 1px solid #e6eaf0;
+    }}
+
+    .rf-card {{
+        background: {LIGHT}; border: 1px solid #dfe7f2; border-radius: 10px;
+        padding: 1rem 1.1rem; height: 100%;
+    }}
+    .rf-card b {{ color: {ACCENT_DARK}; }}
+
+    .rf-kpi {{
+        background: {LIGHT}; border-radius: 10px; padding: .9rem 1rem;
+        border: 1px solid #dfe7f2;
+    }}
+    .rf-kpi .lbl {{ font-size: .78rem; color: #697078; margin-bottom: .2rem; }}
+    .rf-kpi .val {{ font-size: 1.35rem; font-weight: 700; color: {ACCENT_DARK}; }}
+
+    div.stButton > button[kind="primary"] {{
+        background: {ACCENT}; border: none; font-weight: 600;
+    }}
+    div.stButton > button[kind="primary"]:hover {{ background: {ACCENT_DARK}; }}
+</style>
+""", unsafe_allow_html=True)
 
 FREE_LIMIT = lic.get_free_limit()
 ROLES = ["date", "product", "quantity", "unit_price", "total",
@@ -25,6 +72,18 @@ ss = st.session_state
 ss.setdefault("reports_used", 0)
 ss.setdefault("licensed", False)
 
+# ---- restore license from the URL so it survives a page refresh
+# (Streamlit's session_state resets on refresh; the license key lives in
+# the URL as ?lk=... instead, so bookmarking/reopening the link keeps it active)
+qp = st.query_params
+if not ss.licensed and (qkey := qp.get("lk")):
+    ok, _ = lic.verify_license(qkey)
+    if ok:
+        ss.licensed = True
+        ss.license_key = qkey
+    else:
+        del qp["lk"]
+
 
 # ---------------------------------------------------------------- sidebar
 with st.sidebar:
@@ -33,6 +92,14 @@ with st.sidebar:
 
     if ss.licensed:
         st.success("Pro license active - unlimited reports")
+        st.caption("Bookmark this page (with the link in your address bar) "
+                   "so your license stays active next time you visit.")
+        if st.button("Remove license from this browser", use_container_width=True):
+            ss.licensed = False
+            ss.pop("license_key", None)
+            if "lk" in qp:
+                del qp["lk"]
+            st.rerun()
     else:
         remaining = max(0, FREE_LIMIT - ss.reports_used)
         st.info(f"Free plan: **{remaining} of {FREE_LIMIT}** reports left this session")
@@ -43,6 +110,7 @@ with st.sidebar:
             ok, msg = lic.verify_license(key)
             if ok:
                 ss.licensed = True
+                qp["lk"] = key
                 st.success(msg)
                 st.rerun()
             else:
@@ -55,23 +123,28 @@ with st.sidebar:
 
 
 # ---------------------------------------------------------------- main
-st.title("Turn messy sales data into a professional report")
-st.markdown(
-    "Upload a raw **CSV or Excel** export - ReportForge cleans it, detects your "
-    "columns, and builds a polished **PDF report** and **formatted Excel workbook** in seconds."
-)
+st.markdown(f"""
+<div class="rf-hero">
+  <h1>Turn messy sales data into a professional report</h1>
+  <p>Upload a raw CSV or Excel export - ReportForge cleans it, detects your
+  columns, and builds a polished PDF report and formatted Excel workbook in seconds.</p>
+</div>
+""", unsafe_allow_html=True)
 
 uploaded = st.file_uploader("Upload your file", type=["csv", "xlsx", "xls", "xlsm"])
 
 if not uploaded:
     st.markdown("##### What it handles for you")
     c1, c2, c3 = st.columns(3)
-    c1.markdown("**Cleans the mess**\n\nJunk header rows, empty rows, duplicates, "
-                "extra whitespace, `$1,234.50` style values.")
-    c2.markdown("**Understands your data**\n\nAuto-detects date, product, quantity, "
-                "price, customer and region columns.")
-    c3.markdown("**Delivers reports**\n\nKPIs, monthly trends, top products & "
-                "customers - as branded PDF + Excel.")
+    c1.markdown('<div class="rf-card"><b>Cleans the mess</b><br>Junk header rows, '
+               'empty rows, duplicates, extra whitespace, <code>$1,234.50</code> '
+               'style values.</div>', unsafe_allow_html=True)
+    c2.markdown('<div class="rf-card"><b>Understands your data</b><br>Auto-detects '
+               'date, product, quantity, price, customer and region columns.</div>',
+               unsafe_allow_html=True)
+    c3.markdown('<div class="rf-card"><b>Delivers reports</b><br>KPIs, monthly '
+               'trends, top products & customers - as branded PDF + Excel.</div>',
+               unsafe_allow_html=True)
     st.stop()
 
 # ---- load
@@ -141,7 +214,9 @@ if st.button("Clean data & build report", type="primary", disabled=limit_reached
             text = f"{value:,.0f}" if float(value).is_integer() else f"{value:,.2f}"
         else:
             text = str(value)
-        kcols[i].metric(label, text)
+        kcols[i].markdown(
+            f'<div class="rf-kpi"><div class="lbl">{label}</div>'
+            f'<div class="val">{text}</div></div>', unsafe_allow_html=True)
 
     if report.monthly is not None and len(report.monthly) > 1:
         st.bar_chart(report.monthly.set_index("month")["revenue"])
