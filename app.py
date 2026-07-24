@@ -419,31 +419,55 @@ hr {{
     color: {C['text']} !important;
 }}
 
-/* ── Get Pro Key banner ────────────────────────────────── */
-.rf-pro-banner {{
+/* ── Get Pro Key button ────────────────────────────────── */
+.rf-pro-btn {{
     display: inline-flex;
     align-items: center;
     gap: .5rem;
-    padding: .55rem 1.1rem;
+    padding: .55rem 1.2rem;
     border-radius: 10px;
-    font-size: .82rem;
+    font-size: .85rem;
     font-weight: 700;
     letter-spacing: .02em;
-    background: linear-gradient(135deg, rgba(168,85,247,.15) 0%, rgba(0,212,255,.10) 100%);
-    border: 1px solid rgba(168,85,247,.3);
+    background: linear-gradient(135deg, rgba(168,85,247,.18) 0%, rgba(0,212,255,.10) 100%);
+    border: 1px solid rgba(168,85,247,.35);
     color: {C['purple']};
     cursor: pointer;
     transition: all .25s;
     text-decoration: none;
-    box-shadow: 0 0 20px rgba(168,85,247,.08);
+    box-shadow: 0 0 20px rgba(168,85,247,.10);
     float: right;
     margin-bottom: .5rem;
 }}
-.rf-pro-banner:hover {{
+.rf-pro-btn:hover {{
     border-color: {C['purple']};
-    box-shadow: 0 0 30px rgba(168,85,247,.15), 0 4px 16px rgba(0,0,0,.3);
+    box-shadow: 0 0 30px rgba(168,85,247,.2), 0 4px 16px rgba(0,0,0,.3);
     transform: translateY(-2px);
     color: {C['text']};
+}}
+div[data-testid="stButton"] > button[kind="secondary"][aria-describedby="_pro_btn"] {{
+    background: linear-gradient(135deg, rgba(168,85,247,.18), rgba(0,212,255,.08)) !important;
+    border: 1px solid rgba(168,85,247,.35) !important;
+    color: {C['purple']} !important;
+    font-weight: 700 !important;
+    box-shadow: 0 0 20px rgba(168,85,247,.10) !important;
+    float: right;
+}}
+div[data-testid="stButton"] > button[kind="secondary"][aria-describedby="_pro_btn"]:hover {{
+    border-color: {C['purple']} !important;
+    box-shadow: 0 0 30px rgba(168,85,247,.2), 0 4px 16px rgba(0,0,0,.3) !important;
+    transform: translateY(-2px);
+}}
+/* ── Dialog overlay styling ─────────────────────────────── */
+div[data-testid="stDialog"] {{
+    background: rgba(10, 10, 15, 0.92) !important;
+    backdrop-filter: blur(12px);
+}}
+div[data-testid="stDialog"] > div {{
+    background: {C['surface']} !important;
+    border: 1px solid {C['border_glow']} !important;
+    border-radius: 20px !important;
+    box-shadow: 0 0 60px rgba(0,212,255,.1), 0 20px 60px rgba(0,0,0,.6) !important;
 }}
 
 /* ── Scrollbar ─────────────────────────────────────────── */
@@ -479,6 +503,34 @@ if not ss.licensed and (qkey := qp.get("lk")):
         ss.license_key = qkey
     else:
         del qp["lk"]
+
+
+@st.dialog("Activate License")
+def _license_dialog():
+    st.markdown("##### Enter your license key")
+    st.caption("Purchase a key from Gumroad, then paste it here.")
+    dkey = st.text_input("License key", type="password",
+                         placeholder="XXXX-XXXX-XXXX-XXXX",
+                         label_visibility="collapsed",
+                         key="_dlg_key")
+    c1, c2 = st.columns([1, 1])
+    with c1:
+        if st.button("Activate", type="primary", use_container_width=True):
+            if not dkey.strip():
+                st.error("Please enter a key.")
+            else:
+                ok, msg = lic.verify_license(dkey.strip())
+                if ok:
+                    ss.licensed = True
+                    ss.license_key = dkey.strip()
+                    qp["lk"] = dkey.strip()
+                    st.success(msg)
+                    st.rerun()
+                else:
+                    st.error(msg)
+    with c2:
+        st.link_button("Get a key", "https://valorixn.gumroad.com/l/dkyvwb",
+                       use_container_width=True)
 
 # ══════════════════════════════════════════════════════════════════════
 # SIDEBAR
@@ -531,12 +583,8 @@ with st.sidebar:
 # MAIN — HERO (3D glassmorphism)
 # ══════════════════════════════════════════════════════════════════════
 if not ss.licensed:
-    st.markdown(
-        '<div class="rf-pro-banner" style="cursor:default;">'
-        '&#9733; Enter your license key in the sidebar for unlimited reports &rarr;'
-        '</div>',
-        unsafe_allow_html=True,
-    )
+    if st.button("Get Pro Key", key="_pro_btn", use_container_width=False):
+        _license_dialog()
 
 st.markdown(f"""
 <div class="rf-hero">
