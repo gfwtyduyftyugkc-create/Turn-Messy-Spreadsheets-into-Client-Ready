@@ -419,6 +419,33 @@ hr {{
     color: {C['text']} !important;
 }}
 
+/* ── Get Pro Key banner ────────────────────────────────── */
+.rf-pro-banner {{
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .55rem 1.1rem;
+    border-radius: 10px;
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: .02em;
+    background: linear-gradient(135deg, rgba(168,85,247,.15) 0%, rgba(0,212,255,.10) 100%);
+    border: 1px solid rgba(168,85,247,.3);
+    color: {C['purple']};
+    cursor: pointer;
+    transition: all .25s;
+    text-decoration: none;
+    box-shadow: 0 0 20px rgba(168,85,247,.08);
+    float: right;
+    margin-bottom: .5rem;
+}}
+.rf-pro-banner:hover {{
+    border-color: {C['purple']};
+    box-shadow: 0 0 30px rgba(168,85,247,.15), 0 4px 16px rgba(0,0,0,.3);
+    transform: translateY(-2px);
+    color: {C['text']};
+}}
+
 /* ── Scrollbar ─────────────────────────────────────────── */
 ::-webkit-scrollbar {{ width: 8px; }}
 ::-webkit-scrollbar-track {{ background: {C['bg']}; }}
@@ -503,6 +530,14 @@ with st.sidebar:
 # ══════════════════════════════════════════════════════════════════════
 # MAIN — HERO (3D glassmorphism)
 # ══════════════════════════════════════════════════════════════════════
+if not ss.licensed:
+    st.markdown(
+        '<div class="rf-pro-banner" style="cursor:default;">'
+        '&#9733; Enter your license key in the sidebar for unlimited reports &rarr;'
+        '</div>',
+        unsafe_allow_html=True,
+    )
+
 st.markdown(f"""
 <div class="rf-hero">
     <h1>Turn messy data into<br>professional reports</h1>
